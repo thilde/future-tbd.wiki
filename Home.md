@@ -1,4 +1,4 @@
-- [ ] You have self-organized into a team. You have joined one of the "Scrum Teams" groups in Canvas.
+[ ] You have self-organized into a team. You have joined one of the "Scrum Teams" groups in Canvas.
 - [ ] You have named your team. You have created a Slack channel in the course Slack team with your team name.
 - [ ] You have created a public git repository for your team and submitted the repo URL as the solution to this assignment.
 - [ ] The README in your git repo clearly lists your team name and roster. The roster includes each team member's name and the role they play on the team.
