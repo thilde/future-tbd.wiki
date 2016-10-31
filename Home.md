@@ -1,3 +1,5 @@
+#Criteria Submission 1 of 4
+
 - [ ] You have self-organized into a team. You have joined one of the "Scrum Teams" groups in Canvas.
 
 - [ ] You have named your team. You have created a Slack channel in the course Slack team with your team name.
