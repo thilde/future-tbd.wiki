@@ -1,4 +1,4 @@
-#Criteria Submission 1 of 4
+##Criteria Submission 1 of 4
 
 - [ ] You have self-organized into a team. You have joined one of the "Scrum Teams" groups in Canvas.
 
